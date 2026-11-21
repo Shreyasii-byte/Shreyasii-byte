@@ -1,26 +1,74 @@
 # Hi, I'm Shreyasi Doshi 👋
 
-**AI & Machine Learning | Software Development | Data Analytics**
+### AI Governance | Responsible AI | AI Policy
 
-I'm a third-year B.Tech CSE student at Bennett University, interested in building intelligent applications, solving programming problems, and transforming data into actionable insights.
+I'm a third-year Computer Science student at Bennett University, interested in the intersection of artificial intelligence, public policy, responsible innovation, and technology governance.
 
-### 🛠️ Tech Stack
-**Languages:** Python · C++ · SQL · Java  
-**Data Analytics:** Pandas · NumPy · Power BI · Excel  
-**AI/ML:** Scikit-learn · XGBoost · TensorFlow · Time-Series Forecasting  
-**Development:** HTML · CSS · JavaScript · React · Streamlit · MySQL  
-**Tools:** Git · GitHub · Jupyter Notebook · VS Code
+I'm building practical knowledge of AI governance through independent research, technical projects, policy analysis, and applied experimentation.
 
-### 🚀 Featured Projects
-- **Retail Demand Forecasting:** ML-based demand prediction and inventory intelligence.
-- **Alpha Edge:** Stock market analysis using technical indicators and LSTM.
-- **SpendSense:** Expense tracking and financial data management.
-- **Trade Buddy:** Student marketplace web application.
+My current focus is understanding how AI systems can be developed, evaluated, deployed, and governed responsibly.
 
-### 📚 Currently Learning
-Data Structures & Algorithms · Advanced SQL · Machine Learning · Software Development
+## 🔍 Areas of Interest
 
-### 🤝 Connect With Me
-[LinkedIn](https://www.linkedin.com/in/shreyasi-doshi/) · [Email](mailto:shreyasi.insights@gmail.com)
+- AI Governance & Policy
+- Responsible AI and AI Ethics
+- Algorithmic Bias and Fairness
+- AI Safety and Risk Management
+- AI Accountability and Transparency
+- Human Oversight in AI Systems
+- AI Regulation and Institutional Governance
 
-*Building projects, solving problems, and learning continuously.* 🚀
+## 🛠️ Selected Work
+
+### AI Governance & Ethics Portfolio
+An independent learning and research portfolio exploring AI governance frameworks, responsible AI principles, risk management, accountability, and policy implementation.
+
+### AI Recruitment Fairness Audit
+A practical investigation into algorithmic bias in AI-assisted recruitment using Python, scikit-learn and Fairlearn.
+
+Explores fairness evaluation, demographic parity, and bias mitigation using synthetic hiring data.
+
+### AI & Machine Learning Projects
+- Memory AI Assistant
+- AgentGuard
+- ML-Based Scam Detection
+
+These projects explore practical AI applications, system reliability, and responsible deployment considerations.
+
+### Business & Product Projects
+- Bloomify — Founder & Product Lead
+- Trade Buddy — Student marketplace platform
+- Business Performance Dashboard
+
+## 📚 Frameworks & Concepts I'm Exploring
+
+- NIST AI Risk Management Framework (AI RMF)
+- Responsible AI principles
+- Algorithmic impact assessments
+- AI risk identification and mitigation
+- Fairness and accountability
+- Human-in-the-loop oversight
+
+## 💻 Technical Skills
+
+**Programming & Data:** Python, SQL, Pandas, scikit-learn
+
+**AI/ML:** Machine Learning, Model Evaluation, Fairlearn
+
+**Tools:** Git, GitHub, Power BI, Excel
+
+**Governance & Policy:** AI Risk Assessment, Responsible AI, Policy Analysis, Research Synthesis
+
+## 🌱 Currently Working On
+
+- Developing an applied understanding of AI governance.
+- Analysing international AI governance frameworks.
+- Exploring algorithmic fairness and accountability.
+- Building practical AI governance and evaluation projects.
+- Understanding how policy and technical implementation intersect.
+
+## 🤝 Let's Connect
+
+Interested in AI governance, responsible AI, technology policy, and opportunities to contribute to impactful AI initiatives.
+
+[LinkedIn](https://www.linkedin.com/in/shreyasi-doshi/)
