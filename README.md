@@ -51,7 +51,7 @@ These projects explore practical AI applications, system reliability, and respon
 
 ## 💻 Technical Skills
 
-**Programming & Data:** Python, SQL, Pandas, scikit-learn
+**Programming & Data:** Python, SQL, Pandas, scikit-learn, C++
 
 **AI/ML:** Machine Learning, Model Evaluation, Fairlearn
 
