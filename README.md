@@ -1,4 +1,4 @@
-# Hi, I'm Shreyasi Doshi 👋
+# Hi, I'm Shreyasi Doshi 
 
 ### AI Governance | Responsible AI | AI Policy
 
