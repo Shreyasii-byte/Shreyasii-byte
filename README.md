@@ -66,6 +66,7 @@ These projects explore practical AI applications, system reliability, and respon
 - Exploring algorithmic fairness and accountability.
 - Building practical AI governance and evaluation projects.
 - Understanding how policy and technical implementation intersect.
+- Own startup Bloomify
 
 ## 🤝 Let's Connect
 
