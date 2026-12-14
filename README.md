@@ -8,7 +8,7 @@ I'm building practical knowledge of AI governance through independent research, 
 
 My current focus is understanding how AI systems can be developed, evaluated, deployed, and governed responsibly.
 
-## 🔍 Areas of Interest
+## 🔍 Areas of Interest:
 
 - AI Governance & Policy
 - Responsible AI and AI Ethics
